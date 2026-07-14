@@ -22,3 +22,13 @@ The model classifies three types of berries:
 
 ## Result
 The model predicts the berry type and displays the confidence score.
+
+
+## Steps
+
+1. Created the image recognition model in Google Teachable Machine.
+2. Added three berry classes.
+3. Trained the model.
+4. Exported the trained model in TensorFlow (Keras) format.
+5. Loaded the model and labels in Google Colab.
+6. Tested the model with a new image and displayed the predicted class and confidence score.
